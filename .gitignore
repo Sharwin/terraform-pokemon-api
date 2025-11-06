@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Python bytecode
+**/__pycache__/
+*.py[cod]
+
+# Virtual envs
+.venv/
+venv/
+
+# Build artifacts
+build/
+
+# Terraform local files and directories
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+*.tfplan
+
+
